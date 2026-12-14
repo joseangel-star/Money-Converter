@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Conversor de Moneda</title>
+</head>
+<body>
+    <h1 class="app-title">Conversor de Moneda</h1>
+
+    <div class="converter">
+
+        <label for="amount">Cantidad:</label>
+        <input type="number" id="amount" placeholder="Introduce una cantidad">
+
+        <label for="fromCurrency">De:</label>
+        <select id="fromCurrency">
+            <option value="USD">Dólar estadounidense (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+            <option value="VES">Bolívar venezolano (VES)</option>
+        </select>
+
+        <label for="toCurrency">A:</label>
+        <select id="toCurrency">
+            <option value="USD">Dólar estadounidense (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+            <option value="VES">Bolívar venezolano (VES)</option>
+        </select>
+
+        <button id="convertButton">Convertir</button>
+
+        <div class="result-container" id="resultContainer">
+
+
+            <p class="result-label">Conversion</p>
+
+            <h2 id="result">0.00</h2>
+
+            <p id="conversionStatus"></p>
+
+        </div>
+
+        <p id="error"></p>
+    </div> 
+</body>
+</html>
