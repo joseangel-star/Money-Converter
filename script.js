@@ -30,18 +30,18 @@ convertButton.addEventListener("click", function() {
 
     // Check if the amount is empty
     if (amountValue.trim() === "") {
-        error.textContent = "Por favor, ingrese un cantidad";
+        error.textContent = "Please enter an amount.";
         return;
     }
 
     // Check if both currencies are the same
     if (from === to) {
-        error.textContent = "No puedes convertir la misma moneda, intentelo de nuevo.";
+        error.textContent = "You can't convert the same currency.";
         return;
     }
 
     if (amount.value == 0) {
-        error.textContent = "Por favor intentelo de nuevo, la cantidad tiene que ser mayor 0";
+        error.textContent = "Please try again, the amount must be greater than zero.";
         return;
     }
 
